@@ -1,0 +1,60 @@
+{
+  "title": "ChainPulse input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "On-Chain Mode",
+      "type": "string",
+      "description": "Choose what to query: token-snapshot, defi-yields, token-security, wallet-profile, trending-pools, token-due-diligence, or token-compare.",
+      "enum": [
+        "token-snapshot",
+        "defi-yields",
+        "token-security",
+        "wallet-profile",
+        "trending-pools",
+        "token-due-diligence",
+        "token-compare"
+      ],
+      "default": "token-snapshot",
+      "editor": "select"
+    },
+    "chain": {
+      "title": "Default Chain",
+      "type": "string",
+      "description": "Blockchain network (e.g. base, ethereum, arbitrum, optimism, polygon, bsc, solana).",
+      "enum": [
+        "base",
+        "ethereum",
+        "arbitrum",
+        "optimism",
+        "polygon",
+        "bsc",
+        "solana"
+      ],
+      "default": "base",
+      "editor": "select"
+    },
+    "targets": {
+      "title": "Targets",
+      "type": "array",
+      "description": "Token symbols or contract addresses (e.g. 'USDC', '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913') or wallet addresses.",
+      "editor": "stringList",
+      "prefill": [
+        "USDC"
+      ]
+    },
+    "maxItems": {
+      "title": "Max targets to process",
+      "type": "integer",
+      "description": "Safety cap on targets processed in one run (1-200).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 200,
+      "editor": "number"
+    }
+  },
+  "required": [
+    "mode"
+  ]
+}

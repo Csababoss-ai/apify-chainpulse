@@ -1,0 +1,45 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": [
+    {
+      "eventName": "apify-actor-start",
+      "title": "Actor start",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "token-snapshot",
+      "title": "Token price & DEX snapshot",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "defi-yields",
+      "title": "DeFiLlama yields lookup",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "token-security",
+      "title": "GoPlus token security scan",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "wallet-profile",
+      "title": "On-chain wallet profile",
+      "priceUsd": 0.005
+    },
+    {
+      "eventName": "trending-pools",
+      "title": "Trending DEX pools",
+      "priceUsd": 0.004
+    },
+    {
+      "eventName": "token-due-diligence",
+      "title": "Full token due diligence",
+      "priceUsd": 0.015
+    },
+    {
+      "eventName": "token-compare",
+      "title": "Multi-token comparison",
+      "priceUsd": 0.015
+    }
+  ]
+}

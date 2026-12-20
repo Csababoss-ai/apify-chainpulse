@@ -1,0 +1,15 @@
+{
+  "actorSpecification": 1,
+  "name": "chainpulse-onchain-token-defi-wallet-intel",
+  "title": "ChainPulse: Token Snapshots, DeFi Yields & On-Chain Intel",
+  "description": "Fetch live multi-chain token snapshots, DeFiLlama yields, GoPlus token security scans, wallet profiles, and trending DEX pools using 100% public APIs. Zero API keys required.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./INPUT_SCHEMA.json",
+  "output": "./OUTPUT_SCHEMA.json",
+  "dockerfile": "../Dockerfile",
+  "minMemoryMbytes": 512,
+  "maxMemoryMbytes": 1024
+}
